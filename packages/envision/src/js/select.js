@@ -38,7 +38,8 @@ const defaults = {
       inputClass: 'env-select__input',
       dropdownClass: 'env-select__dropdown',
       dropdownContentClass: 'env-select__dropdown__content',
-      itemClass: 'env-select__item',
+      // Tom Select uses .item to find a tag's index during removal.
+      itemClass: 'env-select__item item',
       optionClass: 'env-select__dropdown__option',
       plugins: {
          caret_position: {},
