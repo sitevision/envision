@@ -1351,10 +1351,10 @@ few extra features:
 <dialog
    id="demo-dialog"
   class="env-dialog env-dialog--in"
-  aria-labelledby="dialogHeader-1" open>
+  aria-labelledby="demo-dialog-title" open>
     <h2
       class="env-dialog__title"
-      id="dialogHeader-1"
+      id="demo-dialog-title"
     >
       Dialog Title
     </h2>
@@ -2931,13 +2931,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -2959,13 +2957,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3000,13 +2996,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body env-media__body--inline">
       <h3 class="env-ui-text-subheading">
@@ -3028,13 +3022,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media env-media--column">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image"
-            src="https://envisionui.io/placeholders/text/200x200.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image"
+         src="https://envisionui.io/placeholders/text/200x200.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3058,13 +3050,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media env-media--center">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3084,13 +3074,11 @@ Description: The Media component is used to present user activity chronologicall
 ```html
 <div class="env-media env-media--column env-media--center">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image"
-            src="https://envisionui.io/placeholders/text/200x200.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image"
+         src="https://envisionui.io/placeholders/text/200x200.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3112,13 +3100,11 @@ Alignment modifiers can also be applied to elements within the media container (
 ```html
 <div class="env-media env-media--column env-media">
    <div class="env-media__figure env-media__figure--center">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image"
-            src="https://envisionui.io/placeholders/text/200x200.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image"
+         src="https://envisionui.io/placeholders/text/200x200.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3140,13 +3126,11 @@ Alignment modifiers can also be applied to elements within the media container (
 ```html
 <div class="env-media env-media--bottom">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3170,13 +3154,11 @@ Alignment modifiers can also be applied to elements within the media container (
 ```html
 <div class="env-media env-media--reverse">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3198,13 +3180,11 @@ Alignment modifiers can also be applied to elements within the media container (
 ```html
 <div class="env-media">
    <div class="env-media__figure">
-      <a href="#" aria-hidden="true">
-         <img
-            class="env-image env-image--small"
-            src="https://envisionui.io/placeholders/text/400x400.png"
-            alt=""
-         />
-      </a>
+      <img
+         class="env-image env-image--small"
+         src="https://envisionui.io/placeholders/text/400x400.png"
+         alt=""
+      />
    </div>
    <div class="env-media__body">
       <h3 class="env-ui-text-subheading">
@@ -3219,13 +3199,11 @@ Alignment modifiers can also be applied to elements within the media container (
       </p>
       <div class="env-media">
          <div class="env-media__figure">
-            <a href="#" aria-hidden="true">
-               <img
-                  class="env-image env-image--small"
-                  src="https://envisionui.io/placeholders/text/400x400.png"
-                  alt=""
-               />
-            </a>
+            <img
+               class="env-image env-image--small"
+               src="https://envisionui.io/placeholders/text/400x400.png"
+               alt=""
+            />
          </div>
          <div class="env-media__body">
             <h3 class="env-ui-text-subheading">
@@ -4746,19 +4724,47 @@ Note: All examples below require tabs to be [initialized from JavaScript](#init)
 
 ```html
 <div class="env-tabs example-tabs">
-   <ul class="env-tabs__nav env-tabs__nav--border-bottom" role="tablist">
-      <li role="tab" aria-controls="panel1" aria-selected="true">Tab 1</li>
-      <li role="tab" aria-controls="panel2" aria-selected="false">Tab 2</li>
-      <li role="tab" aria-controls="panel3" aria-selected="false">Tab 3</li>
+   <ul
+      class="env-tabs__nav env-tabs__nav--border-bottom"
+      role="tablist"
+      aria-label="Default tabs"
+   >
+      <li id="tab1" role="tab" aria-controls="panel1" aria-selected="true">
+         Tab 1
+      </li>
+      <li id="tab2" role="tab" aria-controls="panel2" aria-selected="false">
+         Tab 2
+      </li>
+      <li id="tab3" role="tab" aria-controls="panel3" aria-selected="false">
+         Tab 3
+      </li>
    </ul>
 </div>
-<div id="panel1" class="example-panel" role="tabpanel" aria-hidden="false">
+<div
+   id="panel1"
+   class="example-panel"
+   aria-labelledby="tab1"
+   role="tabpanel"
+   aria-hidden="false"
+>
    1
 </div>
-<div id="panel2" class="example-panel" role="tabpanel" aria-hidden="true">
+<div
+   id="panel2"
+   class="example-panel"
+   aria-labelledby="tab2"
+   role="tabpanel"
+   aria-hidden="true"
+>
    2
 </div>
-<div id="panel3" class="example-panel" role="tabpanel" aria-hidden="true">
+<div
+   id="panel3"
+   class="example-panel"
+   aria-labelledby="tab3"
+   role="tabpanel"
+   aria-hidden="true"
+>
    3
 </div>
 ```
@@ -4767,28 +4773,15 @@ Note: All examples below require tabs to be [initialized from JavaScript](#init)
 
 ```html
 <div class="env-tabs env-tabs--simple example-tabs1">
-   <ul class="env-tabs__nav" role="tablist">
-         <li
-            id="tab4"
-            role="tab"
-            aria-controls="panel4"
-            aria-selected="false"
-            >Tab 4</li
-         >
-         <li
-            id="tab5"
-            role="tab"
-            aria-controls="panel5"
-            aria-selected="true"
-            >Tab 5</li
-         >
-         <li
-            id="tab6"
-            role="tab"
-            aria-controls="panel6"
-            aria-selected="false"
-            >Tab 6</li
-         >
+   <ul class="env-tabs__nav" role="tablist" aria-label="Simple tabs">
+      <li id="tab4" role="tab" aria-controls="panel4" aria-selected="false">
+         Tab 4
+      </li>
+      <li id="tab5" role="tab" aria-controls="panel5" aria-selected="true">
+         Tab 5
+      </li>
+      <li id="tab6" role="tab" aria-controls="panel6" aria-selected="false">
+         Tab 6
       </li>
    </ul>
 </div>
@@ -4824,41 +4817,31 @@ Note: All examples below require tabs to be [initialized from JavaScript](#init)
 
 ## Stacked
 
-Add class modifier `env-tabs--column` to tab stack container to make tabs vertical.
+Add `env-tabs--column` and `aria-orientation="vertical"` to the tab list for
+vertical tabs. Use the Up and Down arrow keys to move between tabs.
 
 ```html
 <div class="env-tabs example-tabs3">
-   <ul class="env-tabs__nav env-tabs--column" role="tablist">
-      <li   id="tab7"
-            role="tab"
-            aria-controls="panel7"
-            aria-selected="true"
-            >Tab 7
+   <ul
+      class="env-tabs__nav env-tabs--column"
+      role="tablist"
+      aria-label="Stacked tabs"
+      aria-orientation="vertical"
+   >
+      <li id="tab7" role="tab" aria-controls="panel7" aria-selected="true">
+         Tab 7
       </li>
-      <li   id="tab8"
-            role="tab"
-            aria-controls="panel8"
-            aria-selected="false"
-            >Tab 8
+      <li id="tab8" role="tab" aria-controls="panel8" aria-selected="false">
+         Tab 8
       </li>
-      <li   id="tab9"
-            role="tab"
-            aria-controls="panel9"
-            aria-selected="false"
-            >Tab 9</a
-         >
+      <li id="tab9" role="tab" aria-controls="panel9" aria-selected="false">
+         Tab 9
       </li>
-      <li   id="tab10"
-            role="tab"
-            aria-controls="panel10"
-            aria-selected="false"
-            >Tab 10
+      <li id="tab10" role="tab" aria-controls="panel10" aria-selected="false">
+         Tab 10
       </li>
-      <li   id="tab11"
-            role="tab"
-            aria-controls="panel11"
-            aria-selected="false"
-            >Tab 11
+      <li id="tab11" role="tab" aria-controls="panel11" aria-selected="false">
+         Tab 11
       </li>
    </ul>
 </div>
