@@ -6675,7 +6675,7 @@ __metadata:
     sass: "npm:^1.104.0"
     sass-loader: "npm:^17.1.0"
     terser-webpack-plugin: "npm:^5.6.1"
-    tom-select: "npm:^2.6.1"
+    tom-select: "npm:^2.7.0"
     webpack: "npm:^5.107.2"
     webpack-cli: "npm:^7.0.3"
     webpack-merge: "npm:^6.0.1"
@@ -12631,13 +12631,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tom-select@npm:^2.6.1":
-  version: 2.6.1
-  resolution: "tom-select@npm:2.6.1"
+"tom-select@npm:^2.7.0":
+  version: 2.7.0
+  resolution: "tom-select@npm:2.7.0"
   dependencies:
     "@orchidjs/sifter": "npm:^1.1.0"
     "@orchidjs/unicode-variants": "npm:^1.1.2"
-  checksum: 10c0/57df424e19b629072eaca6d03443bdce8ef9b4f660bef53cfe55a8ad36dbcf413656f84e666b36d134247c7214fad6b671dba35d5196403093e6320f9aa8babd
+  checksum: 10c0/82290a1ac6b59b880d06c4a708bc4a4767477a359268b363426599c09fbd13d758a866e6a5e966db7ba1425b7154d8109e76d6418435cf70d5d1dc42bd031c2d
   languageName: node
   linkType: hard
 

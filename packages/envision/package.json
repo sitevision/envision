@@ -53,7 +53,7 @@
       "embla-carousel-autoplay": "9.0.0-rc04",
       "embla-carousel-fade": "9.0.0-rc04",
       "jquery": "^4.0.0",
-      "tom-select": "^2.6.1"
+      "tom-select": "^2.7.0"
    },
    "browserslist": [
       ">0.5%",
