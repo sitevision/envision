@@ -16,6 +16,10 @@ You can view the documentation and examples at [https://envisionui.io/](https://
 
 Run `yarn build`
 
+## Component tests
+
+Run `yarn playwright install chromium firefox` once to install the test browsers, then run `yarn test` to build and test the documentation examples. The suite runs in Chromium, with an additional Firefox check for the native Select fallback. Use `yarn playwright test` to rerun the suite against an existing build. GitHub Actions runs the tests on pull requests.
+
 ## Accessibility
 
 Read the [Envision accessibility statement](ACCESSIBILITY.md) for accessibility goals, known limitations, and ways to report a barrier.

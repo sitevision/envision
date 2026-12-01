@@ -12,6 +12,7 @@ public
 .cache
 docs
 .eslintcache
+test-results/
 .DS_Store
 package-lock.json
 packages/envision-docs/static/sitevision

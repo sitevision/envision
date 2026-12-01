@@ -21,6 +21,7 @@ export default defineConfig([
       '**/envision.js',
       '**/public',
       '**/.cache',
+      '**/test-results',
    ]),
    {
       extends: compat.extends('eslint:recommended'),

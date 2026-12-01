@@ -39,6 +39,12 @@ jobs:
         run: |
           yarn build
 
+      - name: Install Playwright browsers
+        run: yarn playwright install --with-deps chromium firefox
+
+      - name: Test components
+        run: yarn playwright test
+
       - name: Archive production artifacts
         uses: actions/upload-artifact@v7
         with:
