@@ -44,9 +44,15 @@ test('Collapse keeps visibility and expanded state in sync', async ({
    await toggle.press('Enter');
    await expect(panel).toBeVisible();
    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
-   await panel.evaluate((element) =>
-      Promise.all(element.getAnimations().map(({ finished }) => finished))
-   );
+   // Collapse clears its transition styles when the opening timer finishes.
+   await expect
+      .poll(() =>
+         panel.evaluate((element) => ({
+            transition: element.style.transitionProperty,
+            animations: element.getAnimations().length,
+         }))
+      )
+      .toEqual({ transition: '', animations: 0 });
    await toggle.press('Space');
    await expect(panel).toBeHidden();
    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
