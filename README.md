@@ -1,4 +1,4 @@
-# Envision by Sitevision ![Build Envision and Docs](https://github.com/sitevision/envision/workflows/Build%20Envision%20and%20Docs/badge.svg)
+# Envision by Sitevision [![Envision CI](https://github.com/sitevision/envision/actions/workflows/build-envision-and-docs.yml/badge.svg)](https://github.com/sitevision/envision/actions/workflows/build-envision-and-docs.yml)
 
 An open-source UI library for [Sitevision](https://www.sitevision.se/).
 You can view the documentation and examples at [https://envisionui.io/](https://envisionui.io/)

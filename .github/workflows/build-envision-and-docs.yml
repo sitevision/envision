@@ -1,4 +1,4 @@
-name: Build Envision and Docs
+name: Envision CI
 
 on:
   push:
