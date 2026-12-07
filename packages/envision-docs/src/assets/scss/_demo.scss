@@ -59,13 +59,36 @@ $exampleElPaddingBg: #c3d08a;
    text-decoration: none;
 }
 
-.example-sizing > div,
-.example-sizing-h > div {
-   @include exampleEl;
+.example-sizing-w,
+.example-sizing-h {
+   display: flex;
+   align-items: flex-start;
+   gap: 0.5em;
+   outline: 1px dashed var(--doc-font-color);
+   > div {
+      @include exampleEl;
+      padding: 0.25em;
+   }
+}
+
+.example-sizing-w {
+   flex-direction: column;
+
+   > div {
+      height: 3em;
+      align-content: center;
+   }
 }
 
 .example-sizing-h {
+   flex-direction: row;
    height: 100px;
+
+   > div {
+      width: 4em;
+      text-align: center;
+      flex: 0 0 auto;
+   }
 }
 
 .example-flex {
