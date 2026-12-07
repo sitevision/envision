@@ -15,8 +15,8 @@ Sizing · Envision by Sitevision
 <link href="/images/apple-touch-icon.png" rel="apple-touch-icon">
 <meta content="Astro v7.4.12" name="generator" data-template="default">
 <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js" crossorigin="anonymous" integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8="></script>
-<script src="/dist/envision.js?v=b9672cf"></script>
-<link href="/assets/docs.DDeJMidx.css" rel="stylesheet"></head>
+<script src="/dist/envision.js?v=e78bb87"></script>
+<link href="/assets/docs.BtX4XC94.css" rel="stylesheet"></head>
 <body>
 <div class="layout">
 <header class="header">
@@ -123,60 +123,53 @@ Sizing
 <li class="doc-list__item"><code class="doc-code">h</code> <small>(height)</small></li>
 </ul>
 <h4 class="doc-heading-4" id="size">{size}</h4>
-<p class="doc-p">Available values are percentage-based:</p>
+<p class="doc-p">Percentage values for width and height:</p>
 <ul class="doc-list">
 <li class="doc-list__item"><code class="doc-code">25</code></li>
 <li class="doc-list__item"><code class="doc-code">50</code></li>
 <li class="doc-list__item"><code class="doc-code">75</code></li>
 <li class="doc-list__item"><code class="doc-code">100</code></li>
 </ul>
+<p class="doc-p">Keyword values for width:</p>
+<ul class="doc-list">
+<li class="doc-list__item"><code class="doc-code">stretch</code> <small><span class="doc-badge doc-badge--info">2027.01.1</span></small></li>
+</ul>
+<p class="doc-p">Keyword <code class="doc-code">stretch</code> makes the element fill the available width with its inline margins included.</p>
 <h3 class="doc-heading-3" id="width-examples">Width examples</h3>
-<div class="doc-code-example"><div class="example-sizing">
-<div class="env-p--x-small env-m-block-end--small env-w--25">25%</div>
-<div class="env-p--x-small env-m-block-end--small env-w--50">50%</div>
-<div class="env-p--x-small env-m-block-end--small env-w--75">75%</div>
-<div class="env-p--x-small env-w--100">100%</div>
+<div class="doc-code-example"><div class="example-sizing-w">
+<div class="env-w--25">25%</div>
+<div class="env-w--50">50%</div>
+<div class="env-w--75">75%</div>
+<div class="env-w--100">100%</div>
+<div class="env-m-inline-start--xxx-large env-w--stretch">
+Stretch with left margin
+</div>
 </div></div>
 <div class="doc-code-block doc-code-block--expandable" data-pagefind-ignore="">
-<pre class="language-html" data-language="html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>example-sizing<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--25 env-p--x-small env-m-block-end--small<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>25%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--50 env-p--x-small env-m-block-end--small<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>50%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--75 env-p--x-small env-m-block-end--small<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>75%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--100 env-p--x-small<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>100%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+<pre class="language-html" data-language="html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>example-sizing-w<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--25<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>25%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--50<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>50%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--75<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>75%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--100<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>100%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-w--stretch env-m-inline-start--xxx-large<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+      Stretch with left margin
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
 <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
 </code></pre>
 </div><!--/sv-no-index-->
 <h3 class="doc-heading-3" id="height-examples">Height examples</h3>
 <div class="doc-code-example"><div class="example-sizing-h">
-<div class="env-p--x-small env-d--inline-block env-m-inline-end--small env-h--25">
-25%
-</div>
-<div class="env-p--x-small env-d--inline-block env-m-inline-end--small env-h--50">
-50%
-</div>
-<div class="env-p--x-small env-d--inline-block env-m-inline-end--small env-h--75">
-75%
-</div>
-<div class="env-p--x-small env-d--inline-block env-h--100">100%</div>
+<div class="env-h--25">25%</div>
+<div class="env-h--50">50%</div>
+<div class="env-h--75">75%</div>
+<div class="env-h--100">100%</div>
 </div></div>
 <div class="doc-code-block doc-code-block--expandable" data-pagefind-ignore="">
 <pre class="language-html" data-language="html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>example-sizing-h<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span>
-      <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--25 env-p--x-small env-m-inline-end--small env-d--inline-block<span class="token punctuation">"</span></span>
-   <span class="token punctuation">></span></span>
-      25%
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span>
-      <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--50 env-p--x-small env-m-inline-end--small env-d--inline-block<span class="token punctuation">"</span></span>
-   <span class="token punctuation">></span></span>
-      50%
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span>
-      <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--75 env-p--x-small env-m-inline-end--small env-d--inline-block<span class="token punctuation">"</span></span>
-   <span class="token punctuation">></span></span>
-      75%
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
-   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--100 env-p--x-small env-d--inline-block<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>100%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--25<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>25%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--50<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>50%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--75<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>75%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
+   <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>env-h--100<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>100%<span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
 <span class="token tag"><span class="token tag"><span class="token punctuation">&#x3C;/</span>div</span><span class="token punctuation">></span></span>
 </code></pre>
 </div><!--/sv-no-index-->
@@ -184,6 +177,7 @@ Sizing
 <p class="doc-p">Utility classes are also available for constraining elements to their container:</p>
 <ul class="doc-list">
 <li class="doc-list__item"><code class="doc-code">env-mw--100</code> <small>(max-width)</small></li>
+<li class="doc-list__item"><code class="doc-code">env-mw--stretch</code> <small>(max-width) <span class="doc-badge doc-badge--info">2027.01.1</span></small></li>
 <li class="doc-list__item"><code class="doc-code">env-mh--100</code> <small>(max-height)</small></li>
 </ul>
 <div class="doc-md-link">
