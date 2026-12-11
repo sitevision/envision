@@ -341,12 +341,42 @@ Valid values for `{name}` are: `overline`, `heading`, `sectionheading`, `subhead
 #### Form
 
 - `--env-form-font-family`
-- `--env-form-input-border-radius`
+
+##### Form – Input fields
+
 - `--env-form-input-font-color`
+- `--env-form-input-border-radius`
 - `--env-form-input-border-color`
 - `--env-form-input-background-color`
+- `--env-form-input-font-family` <span class="doc-badge doc-badge--info">2027.01.1</span>
+- `--env-form-input-font-size` <span class="doc-badge doc-badge--info">2027.01.1</span>
+- `--env-form-input-font-weight` <span class="doc-badge doc-badge--info">2027.01.1</span>
+
+##### Form – Labels and legends
+
 - `--env-form-label-font-family`
 - `--env-form-label-font-weight`
+- `--env-form-label-font-size` <span class="doc-badge doc-badge--info">2027.01.1</span>
+- `--env-form-label-font-color` <span class="doc-badge doc-badge--info">2027.01.1</span>
+
+##### Form – Help text <span class="doc-badge doc-badge--info">2027.01.1</span>
+
+- `--env-form-help-font-family`
+- `--env-form-help-font-size`
+- `--env-form-help-font-weight`
+- `--env-form-help-font-color`
+
+##### Form – Error summary <span class="doc-badge doc-badge--info">2027.01.1</span>
+
+- `--env-form-error-summary-background-color`
+- `--env-form-error-summary-font-color`
+- `--env-form-error-summary-title-font-family`
+- `--env-form-error-summary-title-font-size`
+- `--env-form-error-summary-title-font-weight`
+- `--env-form-error-summary-border-width`
+- `--env-form-error-summary-padding`
+- `--env-form-error-summary-link-font-color`
+- `--env-form-error-summary-link-text-decoration`
 
 #### Dialog
 

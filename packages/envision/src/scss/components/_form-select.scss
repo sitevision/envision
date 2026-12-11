@@ -68,7 +68,9 @@ select[multiple].env-form-input,
       border-radius: var(--env-form-input-border-radius);
       appearance: none;
       color: var(--env-form-input-font-color);
+      font-family: var(--env-form-input-font-family);
       font-size: 1em;
+      font-weight: var(--env-form-input-font-weight);
       min-height: calc(
          #{math.div($form-input-height, $form-input-font-size) * 1em} - 2px
       );
