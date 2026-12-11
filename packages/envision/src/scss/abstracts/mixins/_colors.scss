@@ -76,6 +76,8 @@
 
    background-color: var(--env-block-#{$blockName}background-color);
    color: var(--env-block-#{$blockName}font-color);
+   --env-form-label-font-color: var(--env-font-color);
+   --env-form-help-font-color: var(--env-font-color);
 
    &--border {
       border: {
