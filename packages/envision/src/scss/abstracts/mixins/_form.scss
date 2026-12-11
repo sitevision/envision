@@ -6,8 +6,9 @@
    width: 100%;
    margin: 0;
    padding: $form-padding-y $form-padding-x;
-   font-family: var(--env-form-font-family);
-   font-size: var(--env-font-size-medium);
+   font-family: var(--env-form-input-font-family);
+   font-size: var(--env-form-input-font-size);
+   font-weight: var(--env-form-input-font-weight);
    line-height: $form-input-line-height;
    color: var(--env-form-input-font-color);
    background-color: var(--env-form-input-background-color);

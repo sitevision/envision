@@ -38,6 +38,9 @@ test('Form fields show keyboard focus, error descriptions and checked indicators
    await expect(
       page.getByText('Error feedback', { exact: true })
    ).toBeVisible();
+   await expect(
+      page.getByRole('textbox', { name: 'Full name', exact: true })
+   ).toHaveAccessibleDescription('Enter your full name');
 
    for (const id of ['checkbox-2', 'radio-1', 'switch-1']) {
       const option = page.locator(`#${id}`);
@@ -60,6 +63,26 @@ test('Form fields show keyboard focus, error descriptions and checked indicators
       await expect(option).toBeChecked({ checked: !checked });
       await expect.poll(indicator).not.toEqual(before);
    }
+});
+
+test('Standalone select uses the configured input font and weight', async ({
+   page,
+}) => {
+   await serveExample(
+      page,
+      `
+      <div class="env-form-select" style="--env-form-input-font-family: monospace; --env-form-input-font-weight: 700;">
+         <select aria-label="Standalone select"><option>Option</option></select>
+      </div>
+      `
+   );
+   await page.goto('/test-example/');
+
+   const standaloneSelect = page.getByRole('combobox', {
+      name: 'Standalone select',
+   });
+   await expect(standaloneSelect).toHaveCSS('font-family', 'monospace');
+   await expect(standaloneSelect).toHaveCSS('font-weight', '700');
 });
 
 test('Form columns stack as the form container narrows', async ({ page }) => {

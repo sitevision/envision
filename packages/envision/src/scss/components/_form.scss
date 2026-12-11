@@ -2,6 +2,7 @@
 @use '../abstracts/mixins/form-input-range';
 @use '../abstracts/mixins/form-legacy-element';
 @use '../abstracts/mixins/form-legacy-fake-option';
+@use '../abstracts/mixins/focus';
 
 @use 'sass:math';
 
@@ -9,7 +10,7 @@
    input,
    select,
    textarea {
-      font-family: var(--env-form-font-family);
+      font-family: var(--env-form-input-font-family);
    }
 
    input {
@@ -31,22 +32,21 @@
    &-label {
       // Since 2024.07.1
       display: inline-block;
-      color: var(--env-font-color);
+      color: var(--env-form-label-font-color);
       font-family: var(--env-form-label-font-family);
-      font-size: var(--env-font-size-medium);
+      font-size: var(--env-form-label-font-size);
+      font-weight: var(--env-form-label-font-weight);
    }
 
    & legend,
    &-legend {
       // Since 2024.07.1
-      font-weight: 600;
       margin-bottom: var(--env-spacing-x-small);
       padding: 0;
    }
 
    & label,
    &-label {
-      font-weight: var(--env-form-label-font-weight);
       margin-bottom: var(--env-spacing-xx-small);
    }
 
@@ -56,6 +56,8 @@
 
       &--error {
          --env-font-color: var(--env-ui-color-status-error-text);
+         --env-form-help-font-color: var(--env-ui-color-status-error-text);
+         --env-form-label-font-color: var(--env-ui-color-status-error-text);
          --env-font-color-muted: var(--env-ui-color-status-error-text);
          --env-form-input-border-color: var(--env-ui-color-status-error-text);
       }
@@ -68,9 +70,50 @@
 
    &-field-help {
       display: block;
-      color: var(--env-font-color);
-      font-size: var(--env-font-size-small);
+      font-family: var(--env-form-help-font-family);
+      color: var(--env-form-help-font-color);
+      font-size: var(--env-form-help-font-size);
+      font-weight: var(--env-form-help-font-weight);
       margin: var(--env-spacing-x-small) 0 0;
+   }
+
+   &-error-summary {
+      font-family: var(--env-form-font-family);
+      font-size: var(--env-font-size-medium);
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--env-form-error-summary-font-color);
+      background-color: var(--env-form-error-summary-background-color);
+      margin: 0 0 var(--env-spacing-medium);
+      padding: var(--env-form-error-summary-padding);
+      scroll-margin-block-start: var(--env-spacing-medium);
+      border: var(--env-form-error-summary-border-width) solid
+         var(--env-ui-color-status-error-text);
+
+      @include focus.focus-visible;
+
+      &__title {
+         font-family: var(--env-form-error-summary-title-font-family);
+         font-size: var(--env-form-error-summary-title-font-size);
+         font-style: normal;
+         font-weight: var(--env-form-error-summary-title-font-weight);
+         color: var(--env-form-error-summary-font-color);
+         line-height: 1.5;
+         margin: 0 0 var(--env-spacing-medium);
+      }
+
+      &__body {
+         color: var(--env-form-error-summary-font-color);
+         margin-bottom: 0 !important;
+
+         a[href]:any-link,
+         a[href]:any-link:hover {
+            color: var(--env-form-error-summary-link-font-color);
+            text-decoration: var(--env-form-error-summary-link-text-decoration);
+            @include focus.focus-visible;
+         }
+      }
    }
 }
 
