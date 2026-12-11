@@ -720,6 +720,60 @@ Error validation state uses the Status color [Error text](/colors/status-colors/
 </div>
 ```
 
+### Error summary <span class="doc-badge doc-badge--info">2027.01.1</span>
+
+Use `.env-form-error-summary` to list validation errors at the top of the form.
+Use `.env-form-error-summary__title` for the heading and `.env-form-error-summary__body` for the list.
+Link each error to its field and move focus to the summary after a failed submission.
+
+```html nocode
+<div style={'margin-bottom:3em'}>
+   <form class="env-form" action="/">
+      <div
+         aria-live="polite"
+         aria-atomic="true"
+      >
+         <div
+            class="env-form-error-summary"
+            tabindex="-1"
+            role="group"
+            aria-labelledby="example-form-summary-target"
+         >
+            <h2
+               class="env-form-error-summary__title"
+               id="example-form-summary-target"
+            >
+               There is a problem
+            </h2>
+            <ul class="env-text-list env-form-error-summary__body">
+               <li>
+                  <a href="#example-form-summary-text-error">
+                     Enter your full name
+                  </a>
+               </li>
+            </ul>
+         </div>
+      </div>
+      <div class="env-form-field env-form-field--error">
+         <label for="example-form-summary-text-error" class="env-form-label">
+            Full name
+         </label>
+         <input
+            type="text"
+            class="env-form-input"
+            id="example-form-summary-text-error"
+            aria-describedby="error-feedback"
+            required
+         />
+         <p id="error-feedback" class="env-form-field-help">
+            Enter your full name
+         </p>
+      </div>
+      <button class="env-button env-button--primary">Submit</button>
+   </form>
+</div>
+```
+
 ## Deprecated
 
 [Deprecated legacy form classes and components can be found here](/deprecated/form/).

@@ -744,10 +744,30 @@
       'form-font-family': var(--env-font-family),
       'form-label-font-family': var(--env-font-family),
       'form-label-font-weight': $font-weight-semibold,
-      'form-input-border-radius': var(--env-border-radius-medium),
+      'form-label-font-size': var(--env-font-size-medium),
+      'form-label-font-color': var(--env-font-color),
+      'form-input-font-family': var(--env-form-font-family),
       'form-input-font-color': var(--env-font-color),
+      'form-input-font-weight': 400,
+      'form-input-font-size': var(--env-font-size-medium),
+      'form-input-border-radius': var(--env-border-radius-medium),
       'form-input-border-color': $form-input-border-color,
       'form-input-background-color': var(--env-section-background-color),
+      'form-help-font-family': var(--env-font-family),
+      'form-help-font-size': var(--env-font-size-small),
+      'form-help-font-color': var(--env-font-color),
+      'form-help-font-weight': 400,
+      'form-error-summary-background-color': var(--env-section-background-color),
+      'form-error-summary-font-color': var(--env-font-color),
+      'form-error-summary-title-font-family': var(--env-font-family),
+      'form-error-summary-title-font-size': var(--env-font-size-large),
+      'form-error-summary-title-font-weight': 600,
+      'form-error-summary-border-width': 4px,
+      'form-error-summary-padding': var(--env-spacing-medium),
+      'form-error-summary-link-font-color': var(
+            --env-ui-color-status-error-text
+         ),
+      'form-error-summary-link-text-decoration': underline,
    )
 );
 
