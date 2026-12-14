@@ -21,21 +21,30 @@ Classes follow the pattern `env-{property}--{size}`.
 
 #### {size}
 
-Available values are percentage-based:
+Percentage values for width and height:
 
 - `25`
 - `50`
 - `75`
 - `100`
 
+Keyword values for width:
+
+- `stretch` <small><span class="doc-badge doc-badge--info">2027.01.1</span></small>
+
+Keyword `stretch` makes the element fill the available width with its inline margins included.
+
 ### Width examples
 
 ```html
-<div class="example-sizing">
-   <div class="env-w--25 env-p--x-small env-m-block-end--small">25%</div>
-   <div class="env-w--50 env-p--x-small env-m-block-end--small">50%</div>
-   <div class="env-w--75 env-p--x-small env-m-block-end--small">75%</div>
-   <div class="env-w--100 env-p--x-small">100%</div>
+<div class="example-sizing-w">
+   <div class="env-w--25">25%</div>
+   <div class="env-w--50">50%</div>
+   <div class="env-w--75">75%</div>
+   <div class="env-w--100">100%</div>
+   <div class="env-w--stretch env-m-inline-start--xxx-large">
+      Stretch with left margin
+   </div>
 </div>
 ```
 
@@ -43,22 +52,10 @@ Available values are percentage-based:
 
 ```html
 <div class="example-sizing-h">
-   <div
-      class="env-h--25 env-p--x-small env-m-inline-end--small env-d--inline-block"
-   >
-      25%
-   </div>
-   <div
-      class="env-h--50 env-p--x-small env-m-inline-end--small env-d--inline-block"
-   >
-      50%
-   </div>
-   <div
-      class="env-h--75 env-p--x-small env-m-inline-end--small env-d--inline-block"
-   >
-      75%
-   </div>
-   <div class="env-h--100 env-p--x-small env-d--inline-block">100%</div>
+   <div class="env-h--25">25%</div>
+   <div class="env-h--50">50%</div>
+   <div class="env-h--75">75%</div>
+   <div class="env-h--100">100%</div>
 </div>
 ```
 
@@ -67,4 +64,5 @@ Available values are percentage-based:
 Utility classes are also available for constraining elements to their container:
 
 - `env-mw--100` <small>(max-width)</small>
+- `env-mw--stretch` <small>(max-width) <span class="doc-badge doc-badge--info">2027.01.1</span></small>
 - `env-mh--100` <small>(max-height)</small>

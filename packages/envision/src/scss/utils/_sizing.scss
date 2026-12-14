@@ -15,3 +15,11 @@ $properties: (
       max-#{$property}: 100% !important;
    }
 }
+
+.env-w--stretch {
+   width: stretch !important;
+}
+
+.env-mw--stretch {
+   max-width: stretch !important;
+}
